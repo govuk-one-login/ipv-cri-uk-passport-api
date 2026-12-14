@@ -44,6 +44,7 @@ REPO
     unzip -q awscliv2.zip && ./aws/install
     rm -rf ./aws ./awscliv2.zip ./awscliv2.zip.sig ./aws-cli.gpg
 
+    dnf clean all
     rm -rf /var/cache/dnf /var/cache/yum /var/log/*
 EOF
 
