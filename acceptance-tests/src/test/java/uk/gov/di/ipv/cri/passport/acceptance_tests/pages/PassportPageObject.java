@@ -79,7 +79,7 @@ public class PassportPageObject extends UniversalSteps {
     @FindBy(id = "expiryDate-year")
     public WebElement validToYear;
 
-    @FindBy(xpath = "//button[@class='govuk-button button']")
+    @FindBy(id = "continue")
     public WebElement continueButton;
 
     @FindBy(id = "header")
